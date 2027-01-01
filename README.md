@@ -4,7 +4,7 @@
 
 聚光是一款为 HarmonyOS 设计的派对游戏。人齐了，比比谁演得像、谁藏得深。凑不齐一桌，可以邀请 AI 补位；一个人也能慢慢解一道海龟汤。
 
-[下载 1.2.0 · 独立 HAP](https://github.com/ToryChef/SpotOn-Releases/releases/download/v1.2.0/SpotOn-1.2.0-release-signed.hap)　·　[最新正式版与校验值](https://github.com/ToryChef/SpotOn-Releases/releases/latest)　·　[全部发布记录](https://github.com/ToryChef/SpotOn-Releases/releases)
+[下载 1.2.1 · 独立 HAP](https://github.com/ToryChef/SpotOn-Releases/releases/download/v1.2.1/SpotOn-1.2.1-release-signed.hap)　·　[最新正式版与校验值](https://github.com/ToryChef/SpotOn-Releases/releases/latest)　·　[全部发布记录](https://github.com/ToryChef/SpotOn-Releases/releases)
 
 ## 今晚玩什么？
 
@@ -22,15 +22,16 @@
 
 | 发布页附件 | 用途 |
 | --- | --- |
-| [独立签名 HAP](https://github.com/ToryChef/SpotOn-Releases/releases/download/v1.2.0/SpotOn-1.2.0-release-signed.hap) | 需要单独的 `.hap` 文件时选这个，无需解压。能否直接安装取决于设备和系统的安装限制。 |
-| [应用市场分发包 ZIP](https://github.com/ToryChef/SpotOn-Releases/releases/download/v1.2.0/SpotOn-1.2.0-HarmonyOS.zip) | 需要正式签名的 `.app` 分发包时选这个。下载后先解压。 |
+| [独立签名 HAP](https://github.com/ToryChef/SpotOn-Releases/releases/download/v1.2.1/SpotOn-1.2.1-release-signed.hap) | 需要单独的 `.hap` 文件时选这个，无需解压。能否直接安装取决于设备和系统的安装限制。 |
+| [应用市场分发包 ZIP](https://github.com/ToryChef/SpotOn-Releases/releases/download/v1.2.1/SpotOn-1.2.1-HarmonyOS.zip) | 需要正式签名的 `.app` 分发包时选这个。下载后先解压。 |
 
-上表对应 **1.2.0**。其他版本请在[发布记录](https://github.com/ToryChef/SpotOn-Releases/releases)中打开对应版本，在 **Assets（附件）** 下下载。每个版本都列出了 HAP、ZIP 和解压后 APP 各自的 SHA-256 校验值。
+上表对应 **1.2.1**。其他版本请在[发布记录](https://github.com/ToryChef/SpotOn-Releases/releases)中打开对应版本，在 **Assets（附件）** 下下载。每个版本都列出了 HAP、ZIP 和解压后 APP 各自的 SHA-256 校验值。
 
 此仓库只提供正式版本和更新说明。GitHub 自动生成的 **Source code** 压缩包只包含这里的说明文件，不是聚光安装包。
 
 ## 版本回顾
 
+- [1.2.1](https://github.com/ToryChef/SpotOn-Releases/releases/tag/v1.2.1) · 新增桌面卡片和战报分享，海龟汤题库增至 100 道，你演我猜可选跳过规则。
 - [1.2.0](https://github.com/ToryChef/SpotOn-Releases/releases/tag/v1.2.0) · 狼人杀加入 AI 玩家，谁是卧底更新官方词库，海龟汤换上 80 道新题。
 - [1.1.3](https://github.com/ToryChef/SpotOn-Releases/releases/tag/v1.1.3) · AI 情境挑战开放模拟诊室和审讯室，海龟汤支持折叠汤面。
 
